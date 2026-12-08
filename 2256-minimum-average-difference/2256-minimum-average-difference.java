@@ -12,10 +12,10 @@ class Solution {
             forward+=nums[i];
             backward-=nums[i];
 
-            nums[i]=(int)Math.abs((forward/(i+1))-(backward/(n-i-1!=0?n-i-1:1)));
-            if(nums[i]<minValue)
+            int value=(int)Math.abs((forward/(i+1))-(backward/(n-i-1!=0?n-i-1:1)));
+            if(value<minValue)
             {
-                minValue=nums[i];
+                minValue=value;
                 minindex=i;
             }
         }
