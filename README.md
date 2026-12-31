@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Ashok-GH983/Leetcode_Solutions/tree/master/0207-course-schedule) |
 | [0743-network-delay-time](https://github.com/Ashok-GH983/Leetcode_Solutions/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/Ashok-GH983/Leetcode_Solutions/tree/master/0841-keys-and-rooms) |
+| [1791-find-center-of-star-graph](https://github.com/Ashok-GH983/Leetcode_Solutions/tree/master/1791-find-center-of-star-graph) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
